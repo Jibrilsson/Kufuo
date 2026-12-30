@@ -1,0 +1,83 @@
+:root{--nav-height:68px}
+html:has(#top){scroll-padding-top:calc(var(--nav-height) + 8px)}
+.header{
+  position:sticky;top:0;z-index:30;display:flex;align-items:center;
+  height:var(--nav-height);padding-inline:var(--gutter);background:white;
+  color:#101010;font-size:14px;line-height:1.5;
+  transition:background .16s,color .16s;
+}
+.header[data-line=true]{box-shadow:0 1px 0 #00000010,0 5px 15px #00000004}
+.header .brand{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-5px;margin-right:13px;flex:none}
+.header .kufuo-logo{font-size:23px}
+.navigation,.nav-group,.header-actions,.nav-link,.nav-toggle{display:flex;align-items:center}
+.navigation{height:100%;gap:8px}
+.nav-group{height:100%}
+.nav-link{gap:6px;padding:8px 14px;border-radius:6px}
+.nav-link svg,.nav-toggle svg{flex:none;color:#d1d1d1;transition:color .2s}
+.nav-link[aria-expanded=true],.nav-link[aria-expanded=true] svg{color:var(--muted)}
+.nav-link:is(:hover,:focus-visible),.nav-link:is(:hover,:focus-visible) svg{color:var(--accent)}
+.header-actions{gap:8px;margin-left:auto}
+#top .header .button{min-height:38px;padding:8px 24px;line-height:20px;font-size:14px}
+#top .header .button.primary{padding-inline:16px}
+.header .button:not(.primary){border-color:var(--line);box-shadow:0 1px 3px #0000000d}
+.mobile-menu,.mobile-auth,.nav-toggle,.nav-panel[hidden]{display:none}
+.nav-panel{
+  position:absolute;top:100%;left:0;right:0;display:flex;align-items:flex-start;
+  justify-content:space-between;gap:24px;background:white;
+  padding:24px var(--gutter) 40px var(--link-start);
+  box-shadow:0 1px 0 #00000010,0 14px 22px -16px #0002;
+  max-height:calc(100dvh - var(--nav-height));overflow:auto;overscroll-behavior:contain;
+  animation:nav-enter .2s ease-out;
+}
+@keyframes nav-enter{from{opacity:0}to{opacity:1}}
+.nav-panel ul{list-style:none;margin:0;padding:0;flex:none}
+.nav-panel li a{display:flex;align-items:center;padding:2px 14px;font-size:18px;line-height:28px;color:#505050;border-radius:6px;transition:color .2s}
+.nav-panel li a:is(:hover,:focus-visible,[aria-current=page]),.nav-feature:hover strong{color:var(--accent)}
+.nav-feature{display:grid;grid-template-columns:144px 1fr;gap:16px;max-width:440px;flex:1;font-size:13px;line-height:20px;color:var(--muted)}
+.nav-feature img{object-fit:cover;border-radius:8px;background:#f2f2f2}
+.nav-feature small{display:block;font-size:12px;line-height:16px;color:#868686}
+.nav-feature strong{display:block;font-size:15px;font-weight:400;line-height:1.5;color:#161616;margin:4px 0 6px}
+.nav-feature span span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* The expert page starts over film. An open menu or a scroll restores the white bar. */
+#top:has(.expert-portrait) .header{margin-bottom:calc(-1 * var(--nav-height))}
+.header[data-overlay=true]{background:transparent;color:white}
+.header[data-overlay=true] .kufuo-logo img{filter:invert(1)}
+.header[data-overlay=true] .button:not(.primary){color:white;border-color:#ffffff80}
+.header[data-overlay=true] .button:is(.primary,:hover:not(.primary)){background:white;border-color:white;color:#101010}
+.header[data-overlay=true] :focus-visible{outline-color:white}
+@media(min-width:801px) and (max-width:990px){
+  .navigation{gap:2px}
+  #top .header .header-actions .button{padding-inline:12px;font-size:13px}
+  .header .brand{margin-right:4px}
+  .nav-link{font-size:13px;white-space:nowrap}
+  .nav-link,.nav-panel li a{padding-inline:10px}
+  .nav-feature{grid-template-columns:108px 1fr;max-width:355px}
+  .nav-feature img{width:108px;height:108px}
+}
+@media(max-width:800px){
+  :root{--nav-height:72px}
+  .header{padding-inline:24px;gap:15px}
+  .header .brand{margin-right:0}
+  .header-actions .button:first-child:not(:only-child),.nav-link,.nav-feature,.navigation:not([data-mobile=true]){display:none}
+  #top .header .header-actions .button{padding-inline:12px;font-size:12px}
+  .mobile-menu{display:grid;place-items:center;flex:none;width:44px;height:44px;margin-right:-8px;order:1;padding:0}
+  .navigation[data-mobile=true]{
+    display:block;position:absolute;top:100%;inset-inline:0;height:auto;background:white;
+    max-height:calc(100dvh - var(--nav-height));overflow:auto;overscroll-behavior:contain;
+    padding:10px 24px 24px;box-shadow:0 1px 0 var(--line),0 12px 20px -15px #0002;
+    animation:nav-enter .2s ease-out;
+  }
+  .nav-group{display:block;height:auto}
+  .navigation .about-link{display:flex;min-height:56px;font-size:16px;padding:0}
+  .nav-toggle{display:flex;width:100%;justify-content:space-between;min-height:56px;color:inherit;font-size:16px;padding:0}
+  .nav-toggle[aria-expanded=true] svg{transform:rotate(180deg);color:var(--accent)}
+  .nav-panel{position:static;box-shadow:none;max-height:none;padding:0 0 8px;overflow:visible}
+  .nav-panel ul{width:100%}
+  .nav-panel li a{padding:8px 16px;font-size:15px}
+  .mobile-auth{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+}
+@media(max-width:365px){
+  .header{padding-inline:16px;gap:10px}
+  #top .header .mobile-auth .button{padding-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){.nav-panel,.navigation[data-mobile=true]{animation:none}}

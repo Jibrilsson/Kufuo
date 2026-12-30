@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" fill="white" stroke="#101010" stroke-width="5">
+  <title>Connected expertise</title>
+  <path d="M43 101 100 68 157 101 100 134Z" fill="none" stroke-width="8"/>
+  <g id="node">
+    <path d="M69 33 100 15 131 33V69L100 87 69 69Z"/>
+    <path d="M69 33 100 51V87L69 69Z" fill="#101010"/>
+    <path d="M100 51 131 33"/>
+    <path d="M88 33 100 26 112 33 100 40Z" fill="#101010" stroke="none"/>
+  </g>
+  <use href="#node" x="-56" y="54"/>
+  <use href="#node" x="56" y="54"/>
+  <path d="M69 123 100 141 131 123" fill="none" stroke-width="8"/>
+  <path d="M100 140V87" stroke-width="6"/>
+  <path d="M84 133 100 124 116 133V151L100 160 84 151Z" fill="#101010"/>
+  <path d="M84 133 100 142 116 133 100 124Z"/>
+</svg>

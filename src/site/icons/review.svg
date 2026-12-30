@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" fill="white" stroke="#101010" stroke-width="5">
+  <title>Checking an answer</title>
+  <path d="M23 63 105 16 119 24V120L37 167 23 159Z"/>
+  <path fill="#101010" stroke="none" d="M23 63 37 71V167L23 159Z"/>
+  <path d="M23 63 37 71 119 24M37 71V167M51 82 86 62M51 98 104 67M51 114 91 91M51 130 71 118"/>
+  <path fill="#101010" d="M132 116 144 104 182 140V150L170 157 134 121Z"/>
+  <path stroke="none" d="M139 111 146 107 179 139 172 143Z"/>
+  <ellipse fill="#101010" cx="108" cy="91" rx="40" ry="53" transform="rotate(30 108 91)"/>
+  <ellipse cx="121" cy="98" rx="40" ry="53" transform="rotate(30 121 98)"/>
+  <ellipse cx="121" cy="98" rx="30" ry="41" transform="rotate(30 121 98)"/>
+  <path fill="none" stroke-width="7" d="M104 99 115 109 137 75"/>
+</svg>

@@ -1,0 +1,5 @@
+supabase/
+.env*
+.openai/
+dist/
+node_modules/

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" fill="white" stroke="#101010" stroke-width="5">
+  <title>Exchanging ideas</title>
+  <path d="M68 28 85 18 181 73V133L164 143 149 134V153L122 119 68 88Z"/>
+  <path stroke="none" fill="#101010" d="M68 28 164 83V143L149 134V153L122 119 68 88Z"/>
+  <path d="M68 28 164 83 181 73M164 83V143"/>
+  <path fill="none" stroke="white" d="M92 61 146 92M110 87 146 108"/>
+  <path d="M17 78 105 27 121 36V100L79 124 53 158V139L33 151 17 142Z"/>
+  <path fill="#101010" stroke="none" d="M17 78 33 87V151L17 142Z"/>
+  <path d="M17 78 33 87 121 36M33 87V151"/>
+  <path stroke="none" fill="#101010" d="m49 105 8-5 6 4v10l-8 5-6-4zm21-12 8-5 6 4v10l-8 5-6-4zm21-12 8-5 6 4v10l-8 5-6-4z"/>
+</svg>

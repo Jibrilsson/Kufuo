@@ -1,0 +1,174 @@
+/* The two audience overviews share type and spacing, with separate editorial layouts. */
+.audience{
+  --gap:clamp(40px,7vw,128px);
+  --pad:max(var(--gutter),calc((100vw - 1500px)/2));
+  --body:clamp(16px,1.22vw,21px);
+  --fog:#f5f5f3;
+}
+.audience-inner{margin-inline:var(--pad);padding-block:var(--space)}
+.audience h1{font-size:clamp(46px,5.35vw,97px);font-weight:360;letter-spacing:-.055em;line-height:1.05}
+.audience h2{font-size:clamp(34px,3.48vw,62px);line-height:1.1;letter-spacing:-.046em}
+.audience h3{font-size:clamp(21px,1.78vw,31px);letter-spacing:-.032em}
+.audience p,.audience dd{font-size:var(--body);line-height:1.57;color:#5c5c5c;text-wrap:pretty}
+.audience h1+p{font-size:clamp(17px,1.4vw,24px);margin-top:22px;max-width:46ch}
+.audience .site-kicker{font-weight:500;color:inherit;font-size:clamp(14px,1.09vw,18px)}
+.audience .more-link{gap:14px;min-height:44px;line-height:1.4;margin-top:18px}
+.audience .more-link svg{flex:none;transition:transform .2s}
+.audience .more-link:hover svg{transform:translateX(4px)}
+.audience :is(.company-film,.expert-portrait,.audience-invite) .button{margin:0;background:white;color:#111;border-color:white;gap:20px;padding:13px 22px}
+.audience :is(.company-film,.expert-portrait,.audience-invite) .button:hover{background:#e9e9e9}
+.audience :is(.company-film,.expert-portrait,.audience-invite,.company-review) a:focus-visible{outline-color:white}
+.audience :is(.company-film,.expert-portrait,.company-review,.pro-choices) p{color:#f8f8f8}
+.audience :is(.company-film,.company-review) .more-link{color:white}
+.company-film,.company-review,.pro-choices{
+  position:relative;isolation:isolate;display:flex;align-items:flex-end;overflow:hidden;
+  padding:var(--space) var(--pad);min-height:clamp(410px,37vw,720px);background:#171717;color:#fff;
+}
+.company-film{
+  min-height:clamp(470px,65svh,810px);margin:12px var(--gutter) 0;
+  padding:clamp(40px,5vw,100px);border-radius:12px;
+}
+.company-film .film,.company-review .photo,.pro-choices .photo{
+  position:absolute;inset:0;aspect-ratio:auto;z-index:-1;border-radius:0;
+}
+.company-film .film:after,.company-review .photo:after,.pro-choices .photo:after{
+  position:absolute;inset:0;content:"";background:linear-gradient(80deg,#050505df,#08080877 52%,transparent 92%);
+}
+.company-film .film video{object-position:center 43%}
+.company-film h1{max-width:11ch;font-size:clamp(56px,6.35vw,112px)}
+.company-film p{max-width:42ch}
+.company-actions{display:flex;align-items:center;gap:14px 28px;margin-top:30px;flex-wrap:wrap}
+.company-actions .more-link{margin:0}
+.company-value>div{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,80px);margin-top:clamp(38px,4vw,72px);
+}
+.company-value article{padding-top:26px;border-top:1px solid var(--line)}
+.company-value img{margin:0 0 22px -6px}
+.company-value p{max-width:36ch}
+.talent-spread,.pro-interview,.review-boundary{
+  display:grid;grid-template-columns:1.18fr 1fr;align-items:center;gap:var(--gap);padding:var(--space) var(--pad);background:var(--fog);
+}
+.talent-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,22px)}
+.talent-pair .photo{aspect-ratio:.73;width:100%}
+.talent-pair .photo:first-child{margin-top:25%}
+.talent-pair .photo:first-child img{object-position:27% center}
+.talent-pair .photo:last-child img{object-position:52% center}
+.company-path,.audience-faq,.pro-journey,.hire-steps,.review-criteria{
+  display:grid;grid-template-columns:1fr 1.42fr;gap:var(--gap);align-items:start;
+}
+.audience ol{padding:0;list-style:none;margin:0}
+.audience ol li{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,2.1vw,46px);padding:26px 0;border-top:1px solid var(--line)}
+.audience ol li:last-child{padding-bottom:0}
+.audience ol li>span{font-size:14px;color:#666;font-variant-numeric:tabular-nums;line-height:1.8}
+.audience ol li p{margin-top:9px;max-width:52ch}
+.company-review>div,.pro-choices>div{width:min(50%,680px)}
+.company-review h2,.pro-choices h2{max-width:17ch}
+.company-review p,.pro-choices p{max-width:46ch;margin-top:20px}
+.company-teams{border-bottom:1px solid var(--line)}
+.company-teams>div{margin-top:36px}
+.company-teams article{display:grid;grid-template-columns:.75fr 1fr 1.45fr;gap:4vw;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
+.company-teams article:last-child{padding-bottom:0}
+.company-teams span{font-size:15px;line-height:1.65}
+.company-teams p{margin-top:0}
+.audience-faq details{border-top:1px solid var(--line)}
+.audience-faq details:last-child{border-bottom:1px solid var(--line)}
+.audience-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;padding:22px 0;font-size:clamp(17px,1.36vw,24px);letter-spacing:-.025em;line-height:1.4}
+.audience-faq summary::-webkit-details-marker{display:none}
+.audience-faq summary svg{flex:none;transition:transform .2s}
+.audience-faq details[open] svg{transform:rotate(45deg)}
+.audience-faq details p{margin:0 30px 24px 0}
+.audience-invite{display:flex;justify-content:space-between;gap:26px;align-items:center;background:#080808;color:white;padding:var(--space) var(--pad)}
+/* Hiring guides */
+.hire-steps>div{position:sticky;top:calc(var(--nav-height) + 36px)}
+.hire-guide header{display:grid;grid-template-columns:1.15fr 1fr;gap:var(--gap);align-items:end}
+.hire-guide header p{margin:0}
+.hire-guide>.photo{height:clamp(250px,31vw,575px);border-radius:0}
+.hire-steps .more-link{margin-top:10px}
+.hire-steps li>span{font-size:18px}
+.vetting-guide header{display:grid;grid-template-columns:1fr 1.18fr;align-items:center;gap:var(--gap)}
+.vetting-guide .film{aspect-ratio:1.35}
+.review-criteria{border-top:1px solid var(--line)}
+.review-criteria dl{margin:0}
+.review-criteria dt{font-size:clamp(22px,1.8vw,32px);letter-spacing:-.035em}
+.review-criteria dd{margin:12px 0 0}
+.review-criteria dl div+div{margin-top:26px;padding-top:26px;border-top:1px solid var(--line)}
+.review-boundary{grid-template-columns:1fr 1fr;align-items:start}
+.review-boundary h2{font-size:clamp(26px,2.25vw,40px)}
+/* Professionals */
+.professionals .expert-portrait{min-height:clamp(570px,80svh,880px);padding:calc(var(--nav-height) + 90px) var(--pad) var(--space)}
+.professionals .expert-portrait>div{max-width:min(54%,820px)}
+.professionals .expert-portrait .film:before{background:linear-gradient(90deg,#101010be,#10101080 38%,transparent 71%),linear-gradient(#101010ac,transparent 32%,#10101080)}
+.professionals .expert-portrait .button{margin-top:32px}
+.pro-opening{text-align:center}
+.pro-opening p{font-size:clamp(18px,1.52vw,25px);max-width:59ch;margin:20px auto 0}
+.pro-profile{display:grid;grid-template-columns:1.12fr 1fr;gap:var(--gap);align-items:center;padding-top:0}
+.pro-profile .photo{align-self:stretch;min-height:clamp(360px,32vw,520px)}
+.pro-profile ul{list-style:none;padding:0;margin:26px 0 0}
+.pro-profile li{font-size:var(--body);line-height:1.5;padding:17px 0;border-top:1px solid var(--line)}
+.pro-choices{justify-content:end}
+.pro-choices .photo:after{background:linear-gradient(280deg,#090909ed,#0a0a0a90 47%,transparent 96%)}
+.pro-fields>div{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.pro-fields>div+div{display:grid;grid-template-columns:1fr 1.18fr 1fr;gap:clamp(18px,2vw,42px);margin-top:36px}
+.pro-fields .more-link{margin-top:0;flex:none}
+.pro-fields .photo{aspect-ratio:1.04}
+.pro-fields a:nth-child(2) .photo{aspect-ratio:1.23}
+.pro-fields a span{margin-top:18px;display:flex;align-items:center;justify-content:space-between;font-size:clamp(20px,1.6vw,32px);letter-spacing:-.03em}
+.pro-fields a:hover span{text-decoration:underline;text-underline-offset:4px}
+.pro-journey{border-top:1px solid var(--line)}
+.pro-interview{grid-template-columns:1fr 1.15fr}
+.pro-interview .film{width:100%;aspect-ratio:1.47}
+@media(max-width:1000px){
+  .audience{--gap:4.5vw}
+  .company-value>div{gap:24px}
+  .company-value h3{font-size:20px}
+  .company-review>div,.pro-choices>div{width:64%}
+  .pro-interview .film{aspect-ratio:1.14}
+  .talent-pair .photo{aspect-ratio:.58}
+}
+@media(max-height:690px){
+  .hire-steps>div{position:static}
+}
+@media(max-width:760px){
+  .audience{--gap:28px}
+  .audience h1{font-size:clamp(38px,10.4vw,56px)}
+  .audience h2{font-size:clamp(31px,7.8vw,43px)}
+  .audience .site-kicker{font-size:14px;margin-bottom:14px}
+  .audience .more-link{margin-top:12px}
+  .company-film{margin:0;min-height:clamp(460px,66svh,640px);padding:48px var(--pad) 36px;border-radius:0}
+  .company-film h1{font-size:clamp(46px,12vw,60px)}
+  .company-film .film:after,.company-review .photo:after,.pro-choices .photo:after{background:linear-gradient(#0002,#0008 42%,#050505eb)}
+  .company-film .film video{object-position:62% 50%}
+  .company-actions{gap:10px 18px;margin-top:22px}
+  .company-actions .more-link{margin:0;font-size:14px}
+  .company-actions .button{padding-inline:14px!important;gap:10px!important}
+  .company-value>div,.talent-spread,.company-path,.audience-faq,.pro-journey,.hire-steps,.review-criteria,
+  .pro-profile,.pro-interview,.hire-guide header,.vetting-guide header,.review-boundary{grid-template-columns:1fr}
+  .company-value>div{margin-top:28px}
+  .company-value article{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;padding-top:22px}
+  .company-value img{grid-row:1/3;width:48px;height:auto;margin:0}
+  .company-value p{margin:0;max-width:none}
+  .talent-pair{order:1}
+  .talent-pair .photo{aspect-ratio:.92}
+  .talent-pair .photo:first-child{margin-top:12%}
+  .audience ol li{padding:20px 0}
+  .company-review>div,.pro-choices>div{width:100%}
+  .company-review,.pro-choices{align-items:end;min-height:440px;padding-top:130px}
+  .company-teams>div{margin-top:24px}
+  .company-teams article{grid-template-columns:1fr;gap:10px;padding:22px 0}
+  .company-teams span{font-size:14px;color:#606060}
+  .audience-invite{flex-direction:column;align-items:flex-start}
+  .hire-steps>div{position:static}
+  .review-boundary h2{font-size:26px}
+  .vetting-guide .film,.pro-interview .film{width:100%;aspect-ratio:1.47}
+  .professionals .expert-portrait{min-height:650px;justify-content:end;padding:310px var(--pad) 40px}
+  .professionals .expert-portrait>div{max-width:100%}
+  .professionals .expert-portrait .film:before{background:linear-gradient(#111c,transparent 150px,#111a 310px,#111 468px)}
+  .pro-opening{text-align:left}
+  .pro-profile .photo{min-height:0;aspect-ratio:1.45}
+  .pro-profile li:last-child{padding-bottom:0}
+  .pro-fields>div{display:block}
+  .pro-fields>div+div{grid-template-columns:1fr;margin-top:16px;gap:0}
+  .pro-fields>div+div a{display:grid;grid-template-columns:24% 1fr;gap:18px;align-items:center;border-top:1px solid var(--line);padding:14px 0}
+  .pro-fields a span{margin:0}
+  .pro-fields a .photo,.pro-fields a:nth-child(2) .photo{aspect-ratio:1.35}
+}

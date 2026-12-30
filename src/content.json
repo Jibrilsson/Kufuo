@@ -1,0 +1,85 @@
+{
+  "fields": [
+    [
+      [
+        "Software engineering",
+        "Assess code quality, reliability and technical correctness."
+      ],
+      [
+        "Design",
+        "Review usability, interaction patterns and accessibility."
+      ],
+      [
+        "Finance",
+        "Check financial reasoning, assumptions and calculations."
+      ]
+    ],
+    [
+      [
+        "Medicine",
+        "Review medical accuracy and clinical context."
+      ],
+      [
+        "Law",
+        "Assess legal terminology and reasoning in context."
+      ],
+      [
+        "Research",
+        "Assess methodology, evidence and conclusions."
+      ]
+    ],
+    [
+      [
+        "Languages",
+        "Review meaning, tone and regional usage."
+      ],
+      [
+        "Writing",
+        "Assess clarity, structure and audience fit."
+      ],
+      [
+        "Mathematics",
+        "Check calculations, proofs and logical reasoning."
+      ]
+    ]
+  ],
+  "steps": [
+    [
+      "6931349",
+      "1. Tell us what you do",
+      "Choose your field, describe your experience and tell us how many hours you could set aside each week."
+    ],
+    [
+      "interview",
+      "2. Submit for review",
+      "Check your details before submitting. Our team may invite you to a short interview or a task related to your field."
+    ],
+    [
+      "5325018",
+      "3. Hear about a match",
+      "If a project fits your background and availability, we’ll email you. You can decide whether to take it on."
+    ]
+  ],
+  "questions": [
+    [
+      "Who can apply?",
+      "We welcome people with practical experience in a field, from engineering and medicine to writing and design."
+    ],
+    [
+      "How do I prepare for an interview?",
+      "Choose one decision you made at work. Explain your options, what you checked and how the outcome affected someone. Leave out client names and confidential details."
+    ],
+    [
+      "What will the interviewer ask?",
+      "Expect questions about your background and a specific example of your work. The automated interviewer may ask a follow-up based on your answer. A person reviews your application."
+    ],
+    [
+      "Does applying guarantee work?",
+      "No. You’re applying to join an expert network. Project invitations depend on the expertise a team needs and your availability. There’s no fixed wait time."
+    ],
+    [
+      "How much do projects pay?",
+      "Rates depend on the assignment. Before accepting, check the rate, how work is measured, when payment is due and what the project requires."
+    ]
+  ]
+}
